@@ -11,4 +11,43 @@
 </body>
 </html>
 
+<table border="1">
+
+<caption>
+there are many types of sushi,and each one has a unique taste. everyone can find their favotite sushi
+</caption>
+<thead>
+<tr>
+<th scope="col"> sushi type</th>
+<th scope="col">main ingredients</th>
+<th scope="col">description</th> 
+ </tr>
+</thead>
+<tbody>
+<tr>
+  <th scope="row">california roll</th>
+  <td rice , avocado,cucmber,crab</td>
+   <td>a popular sushi roll</td>
+   </tr>
+   </tr>
+       <th scope="row">salmon sushi</td>
+      <td>salmon,rice</td>
+      <td>fresh salmon with rice</td>
+       </tr>
+       </tr>
+         <th scope="row">tuna sushi</td>
+          <td> tuna,rice</td>
+           <td> delicious tuna with rice</td>
+         </tr>
+         </tbody>
+         </table> 
+    
+
+
+      
+
+
+
+
+
 
